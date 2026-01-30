@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env
+
+# Garmin / running data
+*.fit
+*.csv
+
+# Outputs
+outputs/
+plots/
+
+# OS
+.DS_Store
